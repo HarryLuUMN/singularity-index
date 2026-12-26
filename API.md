@@ -23,6 +23,20 @@ Filter `catalog` or `series` by `id` (comma-separated), `topic`, `section` or `g
 
 For `index` and `series`, `from` and `to` include both endpoints. Use `YYYY` or `YYYY-MM`. Add `latest=1` to get the last reading per series in that range. Any endpoint accepts `format=csv`. Invalid parameters return HTTP 400 and unknown IDs return 404.
 
+## Python
+
+With Python’s built-in `urllib`, identify your app in the `User-Agent` header. Cloudflare can reject the default with [HTTP 403, error 1010](https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1010/).
+
+```python
+import json
+from urllib.request import Request, urlopen
+
+url = "https://singularity-index.org/api/v1/index?latest=1"
+request = Request(url, headers={"User-Agent": "IndexReader/1.0"})
+with urlopen(request, timeout=20) as response:
+    print(json.load(response)["data"][0])
+```
+
 ## Reading the data
 
 The index returns `data` with monthly levels, active input counts and weights, and percentage change from a year earlier. Chart results contain `series`, each with a `data` array ordered by date. These are the underlying readings before display transformations. The CSV has one row per reading.
