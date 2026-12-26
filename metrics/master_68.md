@@ -10,7 +10,7 @@ For each month, take the largest estimated training computation of any model pub
 
 Carry each record forward until a higher one appears. The chart uses a logarithmic scale, so equal vertical distances indicate equal ratios.
 
-Higher smoothed values raise the [headline index](../METHODOLOGY.md#index-components). The first eligible reading is Jan 2019.
+Higher smoothed values raised the [December 20 index](../METHODOLOGY.md#index-components). The first eligible reading was Jan 2019.
 
 ## Limitations
 

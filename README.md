@@ -1,12 +1,12 @@
 # Singularity Index
 
-**[Propose a metric](CONTRIBUTING.md)** · [How the index works](METHODOLOGY.md) · [Open the dashboard](https://singularity-index.org/)
+**[API and downloads](API.md)** · [Dashboard](https://singularity-index.org/) · [Method](https://singularity-index.org/about.html#method) · [Propose a metric](CONTRIBUTING.md)
 
 What changes as AI gets more capable? We track the cost of answering science questions, public GitHub pushes, jobs in translation, and hundreds of other measures.
 
-This catalog covers **140 live charts** and **220 other reviewed metrics** in the [public review](https://singularity-index.org/chart-review.csv) on December 20, 2026. Select a metric for its method, source, and limitations. Select the reporting period to open its chart.
+Get [monthly index levels](https://singularity-index.org/api/v1/index), browse the [current charts](https://singularity-index.org/api/v1/catalog), or download [all chart readings as CSV](https://singularity-index.org/api/v1/series?format=csv). The [40 index inputs](https://singularity-index.org/api/v1/catalog?group=all) each have a weight of 2.5%.
 
-Only [21 metrics](METHODOLOGY.md#index-components) feed the headline index. The others help test specific claims or provide context. A change around ChatGPT’s launch cannot establish what caused it.
+The catalog below records the **December 20, 2026 snapshot** with 140 live charts and 220 other reviewed metrics. Its [earlier method](METHODOLOGY.md) used 21 inputs. Chart selection and histories can change. A change around ChatGPT’s launch cannot establish what caused it.
 
 ## Browse by topic
 

@@ -8,7 +8,7 @@
 
 Preprints with at least one computer science classification, by quarter of their first submission date. A paper cross-listed in several subjects can count in each subject.
 
-Higher smoothed values raise the [headline index](../METHODOLOGY.md#index-components). The first eligible reading is Mar 2019.
+Higher smoothed values raised the [December 20 index](../METHODOLOGY.md#index-components). The first eligible reading was Mar 2019.
 
 ## Limitations
 

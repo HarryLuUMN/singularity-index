@@ -45,4 +45,4 @@ Open the linked method page in the [catalog](README.md), choose GitHub’s penci
 
 We look for a clear definition, traceable source, comparable history, and a reason the measure could add information. Flat results and counterexamples are welcome. If only part of the series is available, describe the gap. Link to published sources and leave credentials, personal records, and restricted datasets out of public submissions.
 
-A merged contribution updates this documentation. The live charts and the 21 headline components are selected separately. To discuss an idea before doing the calculation, [open an issue](https://github.com/macrogrants/singularity-index/issues/new).
+A merged contribution updates this documentation. The live charts and the [headline components](https://singularity-index.org/api/v1/catalog?group=all) are selected separately. To discuss an idea before doing the calculation, [open an issue](https://github.com/macrogrants/singularity-index/issues/new).

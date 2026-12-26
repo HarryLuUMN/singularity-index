@@ -8,7 +8,7 @@
 
 For each release month, take the highest mean share of SWE-bench Verified issues resolved by an eligible model in Epoch’s sample up to that month. The sample ends in June 2026. Published tasks may appear in training data, and other leaderboards use different setups.
 
-Higher smoothed values raise the [headline index](../METHODOLOGY.md#index-components). The first eligible reading is Nov 2024.
+Higher smoothed values raised the [December 20 index](../METHODOLOGY.md#index-components). The first eligible reading was Nov 2024.
 
 ## Limitations
 

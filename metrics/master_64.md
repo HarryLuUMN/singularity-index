@@ -8,7 +8,7 @@
 
 Use the revenue Nvidia attributes to its Data Center market platform in each fiscal quarter. Express revenue in billions of current US dollars and date the observation to the last month of that fiscal quarter.
 
-Higher smoothed values raise the [headline index](../METHODOLOGY.md#index-components). The first eligible reading is Jan 2019.
+Higher smoothed values raised the [December 20 index](../METHODOLOGY.md#index-components). The first eligible reading was Jan 2019.
 
 ## Limitations
 

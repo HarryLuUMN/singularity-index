@@ -8,7 +8,7 @@
 
 Monthly published Common Vulnerabilities and Exposures (CVE) records from a fixed group of 98 issuers active in 2019. The panel excludes Linux, Patchstack, Wordfence, WPScan, VulnCheck, VulDB and MITRE.
 
-Higher smoothed values raise the [headline index](../METHODOLOGY.md#index-components). The first eligible reading is Jan 2019.
+Higher smoothed values raised the [December 20 index](../METHODOLOGY.md#index-components). The first eligible reading was Jan 2019.
 
 ## Limitations
 

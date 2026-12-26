@@ -8,7 +8,7 @@
 
 For each month, take the latest dated estimate of IT power capacity for every covered AI data center as of month end. Add the site estimates in gigawatts. A site enters the total when its history begins. Capacity measures potential load. Electricity use also depends on utilization.
 
-Higher smoothed values raise the [headline index](../METHODOLOGY.md#index-components). The first eligible reading is Jan 2021.
+Higher smoothed values raised the [December 20 index](../METHODOLOGY.md#index-components). The first eligible reading was Jan 2021.
 
 ## Limitations
 

@@ -8,7 +8,7 @@
 
 Add the three monthly worldwide semiconductor billings in each complete calendar quarter from the WSTS historical report. The source reports thousands of current US dollars, so divide the total by one million to express it in billions.
 
-Higher smoothed values raise the [headline index](../METHODOLOGY.md#index-components). The first eligible reading is Mar 2019.
+Higher smoothed values raised the [December 20 index](../METHODOLOGY.md#index-components). The first eligible reading was Mar 2019.
 
 ## Limitations
 

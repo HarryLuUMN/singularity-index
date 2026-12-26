@@ -8,7 +8,7 @@
 
 Sum cash purchases of property and equipment at Amazon, Alphabet, Meta, and Microsoft in current US dollars. For cumulative filings, subtract the prior fiscal year-to-date value within the same fiscal year. Count a quarter only when all four companies have data. Through 2010, divide each annual total by four to show an average quarter. Individual quarters begin in 2011.
 
-Higher smoothed values raise the [headline index](../METHODOLOGY.md#index-components). The first eligible reading is Mar 2019.
+Higher smoothed values raised the [December 20 index](../METHODOLOGY.md#index-components). The first eligible reading was Mar 2019.
 
 ## Limitations
 

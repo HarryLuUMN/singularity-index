@@ -10,7 +10,7 @@ Questions posted each quarter on Stack Overflow that were still visible when cou
 
 The chart opens in reduction mode. With the mean of the underlying 2022 readings as the baseline, the reduction is `100 × (baseline − value) / baseline`. A negative result means the value rose.
 
-Lower smoothed values raise the [headline index](../METHODOLOGY.md#index-components). The first eligible reading is Mar 2019.
+Lower smoothed values raised the [December 20 index](../METHODOLOGY.md#index-components). The first eligible reading was Mar 2019.
 
 ## Limitations
 

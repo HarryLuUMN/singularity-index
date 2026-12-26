@@ -8,7 +8,7 @@
 
 Divide the number of businesses in Ramp’s customer sample paying a vendor classified as an AI provider by the number of sampled businesses for the month. Express the result as a percentage.
 
-Higher smoothed values raise the [headline index](../METHODOLOGY.md#index-components). The first eligible reading is Jul 2023.
+Higher smoothed values raised the [December 20 index](../METHODOLOGY.md#index-components). The first eligible reading was Jul 2023.
 
 ## Limitations
 

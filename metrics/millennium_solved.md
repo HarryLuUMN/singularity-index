@@ -10,7 +10,7 @@ Count each of the seven Millennium Prize Problems at the first public claim we r
 
 The step changes on a recorded event and holds its value between events.
 
-Higher smoothed values raise the [headline index](../METHODOLOGY.md#index-components). The first eligible reading is Jan 2019.
+Higher smoothed values raised the [December 20 index](../METHODOLOGY.md#index-components). The first eligible reading was Jan 2019.
 
 ### Partial reading · December 19, 2026
 

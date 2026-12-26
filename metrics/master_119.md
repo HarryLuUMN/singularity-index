@@ -12,7 +12,7 @@ The step falls only when a cheaper qualifying result appears.
 
 The chart opens in reduction mode. With the first comparable reading as the baseline, the reduction is `100 × (baseline − value) / baseline`. A negative result means the value rose.
 
-Lower smoothed values raise the [headline index](../METHODOLOGY.md#index-components). The first eligible reading is Jan 2025.
+Lower smoothed values raised the [December 20 index](../METHODOLOGY.md#index-components). The first eligible reading was Jan 2025.
 
 ## Limitations
 

@@ -8,7 +8,7 @@
 
 For each day, add npm downloads of `@anthropic-ai/claude-code`, `@openai/codex`, and `@google/gemini-cli`. The monthly reading is the median of those daily totals.
 
-Higher smoothed values raise the [headline index](../METHODOLOGY.md#index-components). The first eligible reading is Mar 2025.
+Higher smoothed values raised the [December 20 index](../METHODOLOGY.md#index-components). The first eligible reading was Mar 2025.
 
 ## Limitations
 

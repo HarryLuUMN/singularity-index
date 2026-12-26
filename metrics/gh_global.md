@@ -8,7 +8,7 @@
 
 For each quarter from 2020 onward, sum public Git pushes across economies in GitHub’s Innovation Graph. Omit the EU aggregate to avoid counting member economies twice. For earlier quarters, count public PushEvent records in GH Archive. One push can contain several commits.
 
-Higher smoothed values raise the [headline index](../METHODOLOGY.md#index-components). The first eligible reading is Mar 2020.
+Higher smoothed values raised the [December 20 index](../METHODOLOGY.md#index-components). The first eligible reading was Mar 2020.
 
 ## Limitations
 

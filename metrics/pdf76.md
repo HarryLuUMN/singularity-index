@@ -8,7 +8,7 @@
 
 Monthly net revenue in billions of New Taiwan dollars, dated by sales month. Revenue also reflects chip prices, exchange rates and demand for phones and other devices.
 
-Higher smoothed values raise the [headline index](../METHODOLOGY.md#index-components). The first eligible reading is Jan 2019.
+Higher smoothed values raised the [December 20 index](../METHODOLOGY.md#index-components). The first eligible reading was Jan 2019.
 
 ## Limitations
 

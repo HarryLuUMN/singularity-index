@@ -8,7 +8,7 @@
 
 Sum token counts for the 50 highest-volume models on OpenRouter each day, then sum those daily totals for the calendar month and divide by one trillion. A monthly total requires every day. The roster changes daily. The daily average divides the observed total by the number of days covered.
 
-Higher smoothed values raise the [headline index](../METHODOLOGY.md#index-components). The first eligible reading is Jan 2025.
+Higher smoothed values raised the [December 20 index](../METHODOLOGY.md#index-components). The first eligible reading was Jan 2025.
 
 ## Limitations
 

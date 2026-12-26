@@ -10,7 +10,7 @@ Longest estimated human task duration at which a model succeeds 50% of the time 
 
 The chart uses a logarithmic scale, so equal vertical distances indicate equal ratios.
 
-Higher smoothed values raise the [headline index](../METHODOLOGY.md#index-components). The first eligible reading is Feb 2019.
+Higher smoothed values raised the [December 20 index](../METHODOLOGY.md#index-components). The first eligible reading was Feb 2019.
 
 ## Limitations
 

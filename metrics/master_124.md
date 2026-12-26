@@ -8,7 +8,7 @@
 
 Track the highest reported percentage of ARC-AGI-2 visual reasoning puzzles solved by a model available by each month. Inference spending per puzzle can affect the result.
 
-Higher smoothed values raise the [headline index](../METHODOLOGY.md#index-components). The first eligible reading is Jul 2024.
+Higher smoothed values raised the [December 20 index](../METHODOLOGY.md#index-components). The first eligible reading was Jul 2024.
 
 ## Limitations
 

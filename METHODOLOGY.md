@@ -1,6 +1,8 @@
-# How the Singularity Index works
+# Index method on December 20, 2026
 
-[All metrics](README.md) · [View the component charts](https://singularity-index.org/?collection=index) · [Propose a metric](CONTRIBUTING.md)
+[Current method](https://singularity-index.org/about.html#method) · [API and downloads](API.md) · [All metrics](README.md)
+
+This page preserves the calculation used in the December 20 snapshot. The [current monthly index](https://singularity-index.org/api/v1/index) starts at 100 in January 2000 and combines 40 equally weighted measures.
 
 The black line summarizes changes in 21 measures of AI capability, adoption, infrastructure, and activity. The lowest value in the available history is 0 and the highest is 100. A reading of 100 means a historical high. The scale cannot tell us how close we are to a singularity.
 
