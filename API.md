@@ -25,16 +25,22 @@ For `index` and `series`, `from` and `to` include both endpoints. Use `YYYY` or 
 
 ## Python
 
-With Python’s built-in `urllib`, identify your app in the `User-Agent` header. Cloudflare can reject the default with [HTTP 403, error 1010](https://developers.cloudflare.com/support/troubleshooting/http-status-codes/cloudflare-1xxx-errors/error-1010/).
+Read the latest index level with the standard library.
 
 ```python
 import json
-from urllib.request import Request, urlopen
+from urllib.request import urlopen
 
-url = "https://singularity-index.org/api/v1/index?latest=1"
-request = Request(url, headers={"User-Agent": "IndexReader/1.0"})
-with urlopen(request, timeout=20) as response:
+with urlopen("https://singularity-index.org/api/v1/index?latest=1", timeout=20) as response:
     print(json.load(response)["data"][0])
+```
+
+Load the jobs series directly into pandas.
+
+```python
+import pandas as pd
+
+jobs = pd.read_csv("https://singularity-index.org/api/v1/series?topic=jobs&from=2020&format=csv")
 ```
 
 ## Reading the data
